@@ -26,4 +26,6 @@ I'm a BCA student in Rajkot building web apps with React and Node.js. I'm also e
 | [Crush & Crave](https://github.com/shamir0513/FUTURE_FS_03) | A café website prototype. |
 | [Personal portfolio](https://github.com/shamir0513/shamir-bukhari-portfolio) | My project showcase built with React, Node.js and Express. |
 
-![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=shamir0513&bg_color=141321&color=a9fef7&line=fe428e&point=f8d847&hide_border=true)
+## 🐍 Contribution Activity
+
+![Animated snake tracing my GitHub contributions](./snake.svg)
